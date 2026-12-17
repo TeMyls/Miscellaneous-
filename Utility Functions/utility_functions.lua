@@ -42,7 +42,7 @@ end
 local function new_3D_point(x1, y1, z1, angle_1, angle_2, length)
   local nx = x1 + math.cos(angle_2) * math.cos(angle_1) * length
   local ny = y1 + math.cos(angle_2) * math.sin(angle_1) * length
-  local nz = z1 + math.cos(angle_2)
+  local nz = z1 + math.sin(angle_2) * length
   return nx, ny, nz
 end
 
