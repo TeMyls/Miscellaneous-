@@ -64,5 +64,5 @@ def new_2D_point(x1, y1, angle, length):
 def new_3D_point(x1, y1, z1, angle_1, angle_2, length):
     nx = x1 + math.cos(angle_2) * math.cos(angle_1) * length
     ny = y1 + math.cos(angle_2) * math.sin(angle_1) * length
-    nz = z1 + math.cos(angle_2)
+    nz = z1 + math.sin(angle_2) * length
     return nx, ny, nz
